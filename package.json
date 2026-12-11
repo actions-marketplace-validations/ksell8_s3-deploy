@@ -18,7 +18,7 @@
     "@actions/exec": "^3.0.0",
     "@actions/io": "^3.0.2",
     "@actions/tool-cache": "^4.0.0",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "tar": "^8.1.0"
   },
   "devDependencies": {
